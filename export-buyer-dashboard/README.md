@@ -22,12 +22,6 @@ export-buyer-dashboard/
     └── sample-leads.csv     # Ready-to-import CSV to test lead ingestion
 ```
 
-## How to Run Locally
-
-1. Unzip `export-buyer-dashboard.zip`.
-2. Open `index.html` directly in any modern browser (Chrome, Edge, Firefox) — **no build tools, server, or internet connection required**.
-3. Alternatively, open the folder in VS Code and launch with **Live Server**.
-
 ## Core Modules Included
 
 1. **Overview & Geo Analytics**: Country (USA) -> State -> City narrow-search filtering, 5 live KPI cards, Source Platform distribution, and Data Quality pipeline breakdown.
